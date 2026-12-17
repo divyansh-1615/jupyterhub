@@ -16,6 +16,7 @@ This section is divided into two broad subsections:
 technical-overview
 authenticators
 spawners
+errors
 config-reference
 services
 urls

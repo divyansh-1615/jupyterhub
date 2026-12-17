@@ -398,7 +398,7 @@ So the logical expression for a user being authorized should look like:
 
 #### Custom error messages
 
-Any of these authentication and authorization methods may raise a `web.HTTPError` Exception
+Any of these authentication and authorization methods may raise a {py:class}`tornado.web.HTTPError` exception
 
 ```python
 from tornado import web
@@ -407,6 +407,7 @@ raise web.HTTPError(403, "informative message")
 ```
 
 if you want to show a more informative login failure message rather than the generic one.
+You can also set `.jupyterhub_message` and `.jupyterhub_html_message` on the exception to keep internal details in Hub logs while displaying plain-text or HTML messages on the login form and error pages; see [](#custom-errors).
 
 (authenticator-auth-state)=
 
